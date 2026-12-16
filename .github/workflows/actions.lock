@@ -14,6 +14,18 @@ workflows:
         - 'pypa/gh-action-pypi-publish@7245906fb61fa33a13554f9d5fb856fe61758086'
         - 'signpath/github-action-submit-signing-request@v3'
         - 'softprops/action-gh-release@88b783939ccdbabad21b9a37510aed7fad5f2e60'
+    '.github/workflows/tmp-lock-mismatch.yml':
+        - 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
+    '.github/workflows/tmp-release-probe.yml':
+        - 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
+        - 'actions/checkout@v7.0.1'
+        - 'actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333'
+        - 'actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9'
+        - 'astral-sh/setup-uv@v10.4.2'
+        - 'googleapis/release-please-action@v5.0.0'
+        - 'pypa/gh-action-pypi-publish@7245906fb61fa33a13554f9d5fb856fe61758086'
+        - 'signpath/github-action-submit-signing-request@v3'
+        - 'softprops/action-gh-release@88b783939ccdbabad21b9a37510aed7fad5f2e60'
 dependencies:
     'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1':
         ref: 'v7.0.1'
